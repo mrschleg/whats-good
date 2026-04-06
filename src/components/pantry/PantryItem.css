@@ -1,0 +1,86 @@
+.p-item {
+  display: flex;
+  align-items: center;
+  padding: 11px 10px;
+  gap: 12px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin: 0 -10px;
+  transition: background 0.12s;
+}
+
+.p-item:hover {
+  background: var(--surface);
+}
+
+.p-item:hover .p-arrow {
+  color: var(--olive);
+  transform: translateX(2px);
+}
+
+.p-emoji {
+  font-size: 20px;
+  width: 28px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.p-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.p-name {
+  font-size: 0.86rem;
+  font-weight: 400;
+  color: var(--ink);
+  margin-bottom: 2px;
+}
+
+.p-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.p-detail {
+  font-size: 0.68rem;
+  color: var(--ink-soft);
+  font-weight: 300;
+}
+
+.p-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.p-status {
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.ps-good { color: var(--olive-mid); }
+.ps-low  { color: var(--amber); }
+.ps-ok   { color: var(--ink-soft); }
+
+.p-arrow {
+  color: var(--rule);
+  font-size: 0.9rem;
+  transition: all 0.12s;
+}
+
+.ps-expired { color: #c0392b; }
+
+.p-expiry {
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+}
+
+.p-expiry.expiring { color: var(--amber); }
+.p-expiry.expired  { color: #c0392b; }

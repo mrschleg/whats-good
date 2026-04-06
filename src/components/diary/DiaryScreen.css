@@ -1,0 +1,45 @@
+.diary-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 16px;
+  margin-bottom: 28px;
+}
+
+.diary-header h1 {
+  font-family: var(--font-display);
+  font-size: 2.1rem;
+  font-weight: 200;
+}
+
+.diary-add-btn {
+  background: var(--olive);
+  color: #fff;
+  border: none;
+  padding: 9px 16px;
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  font-family: var(--font-body);
+  border-radius: var(--radius-sm);
+  margin-bottom: 3px;
+  transition: background 0.15s;
+}
+
+.diary-add-btn:hover { background: var(--ink); }
+
+.diary-day {
+  margin-bottom: 32px;
+}
+
+.diary-day-label {
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 4px;
+}

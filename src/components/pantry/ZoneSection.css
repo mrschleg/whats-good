@@ -1,0 +1,47 @@
+.zone-sec {
+  margin-bottom: 36px;
+}
+
+.zone-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.zone-head h3 {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 300;
+  color: var(--ink);
+}
+
+.zone-ct {
+  font-size: 0.68rem;
+  color: var(--ink-soft);
+}
+
+.p-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.add-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 10px;
+  cursor: pointer;
+  color: var(--ink-soft);
+  font-size: 0.76rem;
+  border-top: 1px dashed var(--rule);
+  margin: 4px -10px 0;
+  border-radius: 0 0 4px 4px;
+  transition: color 0.12s;
+}
+
+.add-row:hover {
+  color: var(--olive);
+}

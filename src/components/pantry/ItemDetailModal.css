@@ -1,0 +1,206 @@
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(26, 28, 24, 0);
+  z-index: 200;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.modal-backdrop.open {
+  background: rgba(26, 28, 24, 0.4);
+}
+
+.modal-panel {
+  background: var(--surface);
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+  width: 100%;
+  max-width: var(--page-max);
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 24px var(--page-pad) 40px;
+  position: relative;
+  transform: translateY(100%);
+  transition: transform 0.25s ease-out;
+}
+
+.modal-panel.open {
+  transform: translateY(0);
+}
+
+.modal-close {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  background: none;
+  border: none;
+  font-size: 0.74rem;
+  font-weight: 500;
+  color: var(--olive);
+  font-family: var(--font-body);
+  letter-spacing: 0.03em;
+}
+
+.modal-emoji {
+  font-size: 48px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.modal-field {
+  margin-bottom: 8px;
+}
+
+.modal-name-input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 300;
+  color: var(--ink);
+  padding: 4px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.modal-detail-input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 300;
+  color: var(--ink-mid);
+  padding: 4px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.modal-name-input::placeholder,
+.modal-detail-input::placeholder {
+  color: var(--ink-soft);
+}
+
+.modal-divider {
+  height: 1px;
+  background: var(--rule);
+  margin: 18px 0;
+}
+
+.modal-section {
+  margin-bottom: 14px;
+}
+
+.modal-pick-label {
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin-bottom: 6px;
+}
+
+.modal-pick-row {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.mpick {
+  font-size: 0.68rem;
+  padding: 5px 12px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  color: var(--ink-mid);
+  font-family: var(--font-body);
+  background: none;
+  transition: all 0.12s;
+}
+
+.mpick.sel {
+  background: var(--ink);
+  color: #fff;
+  border-color: var(--ink);
+}
+
+.mpick.sel-costco { background: #eef0f8; color: #4a5a9a; border-color: #c0cae8; }
+.mpick.sel-coop   { background: var(--olive-lt); color: var(--olive); border-color: #c0d4b0; }
+.mpick.sel-wf     { background: #f0f8f0; color: #3a7a3a; border-color: #b0d0b0; }
+.mpick.sel-other  { background: var(--rule); color: var(--ink-mid); border-color: var(--ink-soft); }
+
+.modal-expiry-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.modal-date-input {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  color: var(--ink);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-sm);
+  padding: 6px 10px;
+  background: var(--bg);
+  outline: none;
+}
+
+.modal-date-input:focus {
+  border-color: var(--olive);
+}
+
+.modal-clear-date {
+  font-size: 0.68rem;
+  color: var(--ink-soft);
+  background: none;
+  border: none;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  font-family: var(--font-body);
+}
+
+.modal-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.modal-save-btn {
+  background: var(--olive);
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  transition: background 0.15s;
+}
+
+.modal-save-btn:hover {
+  background: var(--ink);
+}
+
+.modal-delete-btn {
+  font-size: 0.72rem;
+  color: #c0392b;
+  background: none;
+  border: none;
+  font-family: var(--font-body);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color 0.15s;
+}
+
+.modal-delete-btn.confirming {
+  color: #fff;
+  background: #c0392b;
+  text-decoration: none;
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+}

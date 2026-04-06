@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,200;0,9..144,300;0,9..144,400;1,9..144,200;1,9..144,300;1,9..144,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap');
+@import './tokens.css';
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  font-family: var(--font-body);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font-body);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.page {
+  max-width: var(--page-max);
+  margin: 0 auto;
+  padding: 44px var(--page-pad) 100px;
+}
+
+/* Utility — ingredient chip states */
+.ing {
+  font-size: 0.68rem;
+  padding: 3px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--rule);
+  color: var(--ink-mid);
+  background: var(--surface);
+  font-weight: 400;
+  display: inline-block;
+}
+
+.ing.have {
+  background: var(--olive-lt);
+  border-color: transparent;
+  color: var(--olive);
+}
+
+.ing.low {
+  background: var(--amber-lt);
+  border-color: transparent;
+  color: var(--amber);
+}
+
+.ing.need {
+  color: var(--ink-soft);
+  text-decoration: line-through;
+  background: transparent;
+}
+
+/* Store tags */
+.store-tag {
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  padding: 2px 7px;
+  border-radius: var(--radius-sm);
+}
+
+.store-costco { background: var(--store-costco-bg); color: var(--store-costco-text); }
+.store-coop   { background: var(--store-coop-bg); color: var(--store-coop-text); }
+.store-wf     { background: var(--store-wf-bg); color: var(--store-wf-text); }
+.store-other  { background: var(--rule); color: var(--ink-soft); }
+
+/* Status indicators */
+.status-good    { color: var(--olive-mid); }
+.status-ok      { color: var(--ink-soft); }
+.status-low     { color: var(--amber); }
+.status-use-soon { color: var(--amber); }
+.status-expired { color: #c0392b; }
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes beam {
+  0%, 100% { top: 15%; opacity: 0.5; }
+  50% { top: 80%; opacity: 1; }
+}
+
+@keyframes subtlePulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}

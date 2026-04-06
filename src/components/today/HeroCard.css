@@ -1,0 +1,118 @@
+.hero-recipe {
+  display: grid;
+  grid-template-columns: 1fr 190px;
+  gap: 24px;
+  align-items: start;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--rule);
+  margin-bottom: 16px;
+}
+
+@media (max-width: 500px) {
+  .hero-recipe {
+    grid-template-columns: 1fr;
+  }
+  .hero-img-block {
+    order: -1;
+    height: 160px !important;
+  }
+}
+
+.match-line {
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--olive-mid);
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.match-line.partial {
+  color: var(--amber);
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-size: 1.9rem;
+  font-weight: 300;
+  line-height: 1.1;
+  color: var(--ink);
+  margin-bottom: 10px;
+}
+
+.hero-desc {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  font-weight: 300;
+  font-style: italic;
+  color: var(--ink-mid);
+  line-height: 1.65;
+  margin-bottom: 14px;
+}
+
+.ing-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-bottom: 18px;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.btn-make {
+  background: var(--olive);
+  color: #fff;
+  border: none;
+  padding: 10px 22px;
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  border-radius: var(--radius-sm);
+  transition: background 0.15s;
+}
+
+.btn-make:hover {
+  background: var(--ink);
+}
+
+.btn-save {
+  font-size: 0.74rem;
+  color: var(--ink-soft);
+  background: none;
+  border: none;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.hero-img-block {
+  border-radius: var(--radius-md);
+  height: 195px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero-emoji {
+  font-size: 60px;
+}
+
+.time-tag {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: rgba(255, 255, 255, 0.88);
+  font-size: 0.62rem;
+  font-weight: 500;
+  color: var(--ink-mid);
+  padding: 3px 9px;
+  border-radius: var(--radius-sm);
+  letter-spacing: 0.04em;
+}

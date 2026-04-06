@@ -1,0 +1,58 @@
+.shop-preview {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  margin-top: 32px;
+}
+
+.shop-label {
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin-bottom: 16px;
+}
+
+.shop-store {
+  margin-bottom: 16px;
+}
+
+.shop-store:last-child {
+  margin-bottom: 0;
+}
+
+.shop-store-name {
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--rule);
+}
+
+.shop-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 0;
+  font-size: 0.82rem;
+  color: var(--ink-mid);
+  border-bottom: 1px solid var(--rule);
+}
+
+.shop-item:last-child {
+  border-bottom: none;
+}
+
+.si-emoji { font-size: 16px; }
+.si-name  { flex: 1; }
+.si-why {
+  font-size: 0.62rem;
+  color: var(--amber);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}

@@ -1,0 +1,53 @@
+.prep-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 16px;
+  margin-bottom: 28px;
+}
+
+.prep-header h1 {
+  font-family: var(--font-display);
+  font-size: 2.1rem;
+  font-weight: 200;
+}
+
+.prep-add-btn {
+  background: var(--olive);
+  color: #fff;
+  border: none;
+  padding: 9px 16px;
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  font-family: var(--font-body);
+  border-radius: var(--radius-sm);
+  margin-bottom: 3px;
+  transition: background 0.15s;
+}
+
+.prep-add-btn:hover {
+  background: var(--ink);
+}
+
+.prep-empty {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.prep-empty p {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 300;
+  color: var(--ink-mid);
+  font-style: italic;
+}
+
+.prep-empty-hint {
+  font-family: var(--font-body) !important;
+  font-size: 0.78rem !important;
+  font-style: normal !important;
+  color: var(--ink-soft) !important;
+  margin-top: 8px;
+}

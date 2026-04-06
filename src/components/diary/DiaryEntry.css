@@ -1,0 +1,55 @@
+.diary-entry {
+  display: flex;
+  gap: 16px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.diary-entry:last-child { border-bottom: none; }
+
+.diary-entry-time {
+  font-size: 0.66rem;
+  color: var(--ink-soft);
+  font-weight: 300;
+  width: 60px;
+  flex-shrink: 0;
+  padding-top: 2px;
+}
+
+.diary-entry-content {
+  flex: 1;
+}
+
+.diary-entry-meal {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 3px;
+}
+
+.diary-meal-emoji {
+  font-size: 12px;
+}
+
+.diary-meal-type {
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.diary-entry-text {
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+  font-weight: 300;
+  color: var(--ink);
+  margin-bottom: 2px;
+}
+
+.diary-entry-note {
+  font-size: 0.72rem;
+  color: var(--ink-mid);
+  font-weight: 300;
+  font-style: italic;
+}

@@ -1,0 +1,115 @@
+.diary-form {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  margin-bottom: 28px;
+}
+
+.diary-form-label {
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin-bottom: 14px;
+}
+
+.diary-form-section {
+  margin-bottom: 14px;
+}
+
+.diary-pick-label {
+  font-size: 0.6rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin-bottom: 6px;
+}
+
+.diary-pick-row {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+.diary-pick {
+  font-size: 0.68rem;
+  padding: 5px 12px;
+  border: 1px solid var(--rule);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  color: var(--ink-mid);
+  font-family: var(--font-body);
+  background: none;
+  transition: all 0.12s;
+}
+
+.diary-pick.sel {
+  background: var(--ink);
+  color: #fff;
+  border-color: var(--ink);
+}
+
+.diary-text-input {
+  width: 100%;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 300;
+  color: var(--ink);
+  border: none;
+  border-bottom: 1px solid var(--rule);
+  outline: none;
+  background: transparent;
+  padding: 10px 0;
+  margin-bottom: 8px;
+}
+
+.diary-text-input::placeholder { color: var(--ink-soft); }
+.diary-text-input:focus { border-bottom-color: var(--olive); }
+
+.diary-note-input {
+  width: 100%;
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  color: var(--ink-mid);
+  border: none;
+  border-bottom: 1px solid var(--rule);
+  outline: none;
+  background: transparent;
+  padding: 8px 0;
+  margin-bottom: 16px;
+}
+
+.diary-note-input::placeholder { color: var(--ink-soft); }
+.diary-note-input:focus { border-bottom-color: var(--olive); }
+
+.diary-form-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.diary-submit-btn {
+  background: var(--olive);
+  color: #fff;
+  border: none;
+  padding: 9px 18px;
+  font-size: 0.74rem;
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+  transition: background 0.15s;
+}
+
+.diary-submit-btn:hover { background: var(--ink); }
+
+.diary-cancel-btn {
+  background: none;
+  border: 1px solid var(--rule);
+  color: var(--ink-mid);
+  padding: 9px 14px;
+  font-size: 0.74rem;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-body);
+}

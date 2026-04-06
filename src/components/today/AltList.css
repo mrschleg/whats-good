@@ -1,0 +1,75 @@
+.alts-label {
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin-bottom: 8px;
+}
+
+.alt-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.alt-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 12px;
+  gap: 12px;
+  cursor: pointer;
+  border-radius: var(--radius-lg);
+  transition: background 0.12s;
+  margin: 0 -12px;
+}
+
+.alt-item:hover {
+  background: var(--surface);
+}
+
+.alt-item:hover .alt-arrow {
+  color: var(--olive);
+  transform: translateX(2px);
+}
+
+.alt-emoji {
+  font-size: 18px;
+  width: 26px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.alt-name {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 300;
+  color: var(--ink);
+  flex: 1;
+}
+
+.alt-time {
+  font-size: 0.66rem;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+.alt-status {
+  font-size: 0.63rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.s-full {
+  color: var(--olive-mid);
+}
+
+.s-partial {
+  color: var(--amber);
+}
+
+.alt-arrow {
+  color: var(--rule);
+  font-size: 1rem;
+  flex-shrink: 0;
+  transition: all 0.12s;
+}
