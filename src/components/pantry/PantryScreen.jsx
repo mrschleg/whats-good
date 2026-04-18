@@ -7,14 +7,14 @@ import ScanModal from './ScanModal';
 import ShoppingList from './ShoppingList';
 import ItemDetailModal from './ItemDetailModal';
 import AuditView from './AuditView';
-import { usePantry } from '../../hooks/usePantry';
+import { usePantryData } from '../../lib/DataContext';
 import { getExpiryStatus } from '../../lib/expiryUtils';
 import './PantryScreen.css';
 
 const ZONES = ['all', 'fridge', 'freezer', 'pantry', 'counter'];
 
 export default function PantryScreen() {
-  const { items, updateItem, deleteItem } = usePantry();
+  const { items, updateItem, deleteItem } = usePantryData();
   const [activeZone, setActiveZone] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [showScanner, setShowScanner] = useState(false);

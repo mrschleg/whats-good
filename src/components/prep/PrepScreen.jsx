@@ -1,11 +1,11 @@
 import { useState } from 'react';
 import PrepForm from './PrepForm';
 import PrepList from './PrepList';
-import { usePrep } from '../../hooks/usePrep';
+import { usePrepData } from '../../lib/DataContext';
 import './PrepScreen.css';
 
 export default function PrepScreen() {
-  const { preps, addPrep, markUsed } = usePrep();
+  const { preps, addPrep, markUsed } = usePrepData();
   const [showForm, setShowForm] = useState(false);
 
   const handleAdd = (prep) => {

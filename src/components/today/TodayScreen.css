@@ -1,0 +1,55 @@
+.suggestions-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  margin-bottom: 28px;
+  border-radius: var(--radius-md);
+  font-size: 0.72rem;
+  font-weight: 400;
+  font-family: var(--font-body);
+}
+
+.suggestions-status.loading {
+  background: var(--olive-lt);
+  color: var(--olive);
+}
+
+.suggestions-status.fresh {
+  background: var(--sage-lt);
+  color: var(--olive);
+}
+
+.suggestions-status.error {
+  background: var(--amber-lt);
+  color: var(--amber);
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--olive);
+  flex-shrink: 0;
+  animation: subtlePulse 1.4s ease-in-out infinite;
+}
+
+.status-dot.fresh {
+  background: var(--olive-mid);
+  animation: none;
+}
+
+.retry-btn {
+  margin-left: auto;
+  background: none;
+  border: none;
+  color: inherit;
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  padding: 0;
+  cursor: pointer;
+}
+
+.retry-btn:hover { color: var(--ink); }

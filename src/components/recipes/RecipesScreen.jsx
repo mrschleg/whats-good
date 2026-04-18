@@ -1,11 +1,11 @@
 import { useState, useMemo, useEffect } from 'react';
 import RecipeCard from './RecipeCard';
-import { useRecipes } from '../../hooks/useRecipes';
+import { useRecipesData } from '../../lib/DataContext';
 import { MEAL_TYPES } from '../../lib/mockRecipeData';
 import './RecipesScreen.css';
 
 export default function RecipesScreen() {
-  const { recipes, fetchImages } = useRecipes();
+  const { recipes, fetchImages } = useRecipesData();
   const [activeMeal, setActiveMeal] = useState('all');
   const [searchQuery, setSearchQuery] = useState('');
   const [imagesFetched, setImagesFetched] = useState(false);

@@ -5,18 +5,26 @@ import RecipesScreen from './components/recipes/RecipesScreen';
 import PantryScreen from './components/pantry/PantryScreen';
 import PrepScreen from './components/prep/PrepScreen';
 import DiaryScreen from './components/diary/DiaryScreen';
+import { DataProvider, usePantryData } from './lib/DataContext';
+
+function AppNav() {
+  const { items } = usePantryData();
+  return <Nav itemCount={items.length} />;
+}
 
 export default function App() {
   return (
-    <BrowserRouter>
-      <Nav itemCount={47} />
-      <Routes>
-        <Route path="/" element={<TodayScreen />} />
-        <Route path="/recipes" element={<RecipesScreen />} />
-        <Route path="/pantry" element={<PantryScreen />} />
-        <Route path="/prep" element={<PrepScreen />} />
-        <Route path="/diary" element={<DiaryScreen />} />
-      </Routes>
-    </BrowserRouter>
+    <DataProvider>
+      <BrowserRouter>
+        <AppNav />
+        <Routes>
+          <Route path="/" element={<TodayScreen />} />
+          <Route path="/recipes" element={<RecipesScreen />} />
+          <Route path="/pantry" element={<PantryScreen />} />
+          <Route path="/prep" element={<PrepScreen />} />
+          <Route path="/diary" element={<DiaryScreen />} />
+        </Routes>
+      </BrowserRouter>
+    </DataProvider>
   );
 }

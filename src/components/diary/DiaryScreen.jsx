@@ -1,7 +1,7 @@
 import { useState, useMemo } from 'react';
 import DiaryEntry from './DiaryEntry';
 import DiaryForm from './DiaryForm';
-import { useDiary } from '../../hooks/useDiary';
+import { useDiaryData } from '../../lib/DataContext';
 import './DiaryScreen.css';
 
 function groupByDay(entries) {
@@ -29,7 +29,7 @@ function formatDayLabel(dateStr) {
 }
 
 export default function DiaryScreen() {
-  const { entries, addEntry } = useDiary();
+  const { entries, addEntry } = useDiaryData();
   const [showForm, setShowForm] = useState(false);
 
   const grouped = useMemo(() => groupByDay(entries), [entries]);
